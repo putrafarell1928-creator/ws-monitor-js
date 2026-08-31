@@ -1,0 +1,13 @@
+{
+  "name": "ws-monitor-js",
+  "version": "1.0.0",
+  "description": "Discord WS Monitoring Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.27.0",
+    "dotenv": "^17.4.2"
+  }
+}
